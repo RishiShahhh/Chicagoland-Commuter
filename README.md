@@ -11,7 +11,22 @@ The objective of this project is to provide users with a single platform that co
 For example, a commuter traveling from Elgin to the University of Illinois Chicago can compare driving directly to campus with driving to a Metra station, taking a train downtown, and transferring to a CTA bus.
 
 The application can also be installed on the home screen of iPhone and Android devices.
+
 ## Project Screenshots
+
+### Park and Ride
+
+![Park and Ride](screenshots/park-and-ride.png)
+
+A commute to UIC using driving, Metra, and CTA bus services,
+including estimated travel times and transfer information.
+
+### Public Transportation Planning
+
+![Transit Planning](screenshots/transit-planning.png)
+
+A trip from Naperville to Soldier Field using Metra and CTA
+buses, including departure times, stops, and walking connections.
 
 
 ## Project Demonstration
