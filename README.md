@@ -31,7 +31,9 @@ buses, including departure times, stops, and walking connections.
 
 ## Project Demonstration
 
-*Demonstration video coming soon.*
+The following video demonstrates the current functionality of Chicagoland Commuter, which is still a work in progress.
+
+[Watch Project Demonstration](https://drive.google.com/file/d/1KaXmeOTFhQpL7q_xMRwm2jqcJsvPYxN2/view?usp=sharing)
 
 ## Key Features
 
